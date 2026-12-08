@@ -1,8 +1,5 @@
 # 👋 Hello, I'm Boris
 
-<a href="https://www.linkedin.com/in/boris-valero-0153982b6/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B2%2FVuIIsdTA2wBBVwDWx13w%3D%3D"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://github.com/boris-valero"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github" alt="GitHub"/></a>
-
 ---
 
 ## 🇫🇷 À propos de moi
